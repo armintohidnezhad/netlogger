@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Netregister" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- رنگ‌های اصلی -->
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/blue_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- پس‌زمینه و سطح‌ها -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+
+        <!-- ریپل کلی -->
+        <item name="colorControlHighlight">@color/ripple_white</item>
+
+        <!-- فونت (اختیاری) -->
+        <!-- <item name="android:fontFamily">@font/your_font</item> -->
+
+    </style>
+
+    <style name="Theme.Netregister" parent="Base.Theme.Netregister" />
+</resources>
